@@ -1,4 +1,4 @@
-# Distributed Matrix Multiplication Using Cannon's Algorithm (MPI, C)
+# Distributed Matrix Multiplication (MPI, C)
 
 A parallel implementation of square matrix multiplication ($C = A \times B$) across distributed-memory processes and the **Message Passing Interface (MPI)**.
 
